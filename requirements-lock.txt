@@ -1,0 +1,25 @@
+# Verified environment for this release (Python 3.13).
+#
+# torch==2.13.0 installs the platform default wheel.  The verification run used
+# the CUDA 12.6 build on Windows; a CPU wheel reproduces the same predictions.
+# GPU is only used by the optional training entry point.
+#
+# The locked V25 checkpoint was pickled with scikit-learn 1.9.1.  It loads and
+# reproduces every shipped prediction under the versions below, with the
+# expected cross-version pickle warnings only; the numerical checks in
+# release.verify are the gate.
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.10.0
+torch==2.13.0
+lightgbm==4.7.0
+xgboost==3.4.0
+catboost==1.2.10
+joblib==1.5.3
+pyarrow==25.0.0
+matplotlib==3.11.0
+pymupdf==1.28.0
+openpyxl==3.1.5
+pytest==9.1.1
+python-pptx==1.0.2
